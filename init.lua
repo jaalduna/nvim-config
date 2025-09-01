@@ -2,7 +2,7 @@
 
 require("config.lazy")
 
--- vim.cmd.colorscheme("catppuccin")
+vim.cmd.colorscheme("catppuccin")
 
 vim.api.nvim_set_keymap("n", "<leader>1", ":ToggleTerm 1<CR>", { noremap = true, silent = true })
 vim.api.nvim_set_keymap("n", "<leader>2", ":ToggleTerm 2<CR>", { noremap = true, silent = true })
